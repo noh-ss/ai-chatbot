@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI 챗봇 데모</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>AI 챗봇 데모 사이트</h1>
+        <p>우측 하단의 챗봇을 확인해보세요!</p>
+    </div>
+
+    <!-- 챗봇 컨테이너 -->
+    <div class="chatbot-container" id="chatbot">
+        <div class="chatbot-header">
+            <h3>AI 지누</h3>
+            <button class="close-btn" id="closeBtn">&times;</button>
+        </div>
+        <div class="chatbot-messages" id="chatMessages">
+            <div class="message bot-message">
+                <div class="message-avatar">🤖</div>
+                <div class="message-content">안녕하세요! 무엇을 도와드릴까요?</div>
+            </div>
+        </div>
+        <div class="chatbot-input">
+            <input type="text" id="userInput" placeholder="메시지를 입력하세요...">
+            <button id="sendBtn">전송</button>
+        </div>
+    </div>
+
+    <!-- 챗봇 토글 버튼 -->
+    <button class="chatbot-toggle" id="chatbotToggle">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
+        </svg>
+    </button>
+
+    <script src="script.js"></script>
+</body>
+</html>
