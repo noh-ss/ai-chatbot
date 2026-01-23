@@ -117,9 +117,9 @@ body {
 
 /* 챗봇 헤더 */
 .chatbot-header {
-    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    background: #5B9BD5;
     color: white;
-    padding: 20px;
+    padding: 15px 20px;
     border-radius: 15px 15px 0 0;
     display: flex;
     justify-content: space-between;
@@ -154,7 +154,7 @@ body {
     flex: 1;
     padding: 20px;
     overflow-y: auto;
-    background: #f8f9fa;
+    background: #B4B8C5;
 }
 
 .message {
@@ -189,8 +189,9 @@ body {
 }
 
 .bot-message .message-avatar {
-    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    background: white;
     order: -1;
+    border: 1px solid #ddd;
 }
 
 .user-message .message-avatar {
@@ -207,9 +208,10 @@ body {
 }
 
 .bot-message .message-content {
-    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
-    color: white;
+    background: white;
+    color: #333;
     border-bottom-left-radius: 4px;
+    box-shadow: 0 1px 2px rgba(0,0,0,0.1);
 }
 
 .user-message {
@@ -220,6 +222,7 @@ body {
     background: #e9ecef;
     color: #333;
     border-bottom-right-radius: 4px;
+    box-shadow: 0 1px 2px rgba(0,0,0,0.1);
 }
 
 /* 타이핑 인디케이터 */
@@ -227,16 +230,17 @@ body {
     display: flex;
     align-items: center;
     padding: 12px 16px;
-    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    background: white;
     border-radius: 18px;
     border-bottom-left-radius: 4px;
     max-width: 80px;
+    box-shadow: 0 1px 2px rgba(0,0,0,0.1);
 }
 
 .typing-indicator span {
     height: 8px;
     width: 8px;
-    background: white;
+    background: #999;
     border-radius: 50%;
     display: inline-block;
     margin: 0 2px;
@@ -264,46 +268,35 @@ body {
 
 /* 입력 영역 */
 .chatbot-input {
-    padding: 15px;
+    padding: 15px 20px;
     background: white;
     border-radius: 0 0 15px 15px;
     display: flex;
     gap: 10px;
-    border-top: 1px solid #e9ecef;
+    border-top: 1px solid #e0e0e0;
 }
 
 .chatbot-input input {
     flex: 1;
     padding: 12px 16px;
-    border: 2px solid #e9ecef;
+    border: none;
     border-radius: 25px;
     font-size: 0.95rem;
     outline: none;
-    transition: border-color 0.2s;
+    background: #f0f0f0;
+    transition: background-color 0.2s;
 }
 
 .chatbot-input input:focus {
-    border-color: #667eea;
+    background: #e8e8e8;
+}
+
+.chatbot-input input::placeholder {
+    color: #999;
 }
 
 .chatbot-input button {
-    padding: 12px 24px;
-    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
-    color: white;
-    border: none;
-    border-radius: 25px;
-    cursor: pointer;
-    font-weight: 600;
-    transition: opacity 0.2s;
-}
-
-.chatbot-input button:hover:not(:disabled) {
-    opacity: 0.9;
-}
-
-.chatbot-input button:disabled {
-    opacity: 0.5;
-    cursor: not-allowed;
+    display: none;
 }
 
 /* 커서 애니메이션 */
